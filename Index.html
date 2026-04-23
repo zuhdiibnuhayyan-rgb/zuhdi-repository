@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amba Tukam</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #ffffff;
+      color: #333;
+    }
+
+    header {
+      background: #00bcd4;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #00bcd4, #e0f7fa);
+      height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      color: #fff;
+    }
+
+    .hero p {
+      margin-top: 10px;
+      color: #f0f0f0;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: white;
+      color: #00bcd4;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .card-container {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #e0f7fa;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+    }
+
+    footer {
+      background: #00bcd4;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      nav a {
+        display: block;
+        margin: 5px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>Amba Tukam</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Welcome to My Landing Page</h1>
+    <p>Simple, clean, and responsive design</p>
+    <button class="btn">Get Started</button>
+  </div>
+</section>
+
+<section class="section">
+  <h2>About Me</h2>
+  <p>Saya adalah seorang kreator yang suka membuat project multimedia dan website sederhana.</p>
+</section>
+
+<section class="section">
+  <h2>My Services</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Design</h3>
+      <p>Membuat desain menarik dan modern</p>
+    </div>
+    <div class="card">
+      <h3>Video Editing</h3>
+      <p>Edit video kreatif dan engaging</p>
+    </div>
+    <div class="card">
+      <h3>Web Basic</h3>
+      <p>Membuat website sederhana dan responsive</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Amaba Tukam</p>
+</footer>
+
+</body>
+</html>
